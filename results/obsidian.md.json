@@ -1,7 +1,7 @@
 {
   "url": "https://obsidian.md",
   "site": "obsidian.md",
-  "created_at": "2026-12-02T09:20:49+00:00",
+  "created_at": "2026-12-02T09:56:25+00:00",
   "pages_crawled": 50,
   "page_limit": 50,
   "pages_blocked_by_robots": 0,
@@ -1271,39 +1271,38 @@
     }
   },
   "action_plan": {
-    "source": "rules",
+    "source": "llm",
     "actions": [
       {
         "priority": 1,
         "metric": "structured_data",
-        "action": "Add JSON-LD describing the product (e.g. SoftwareApplication) to the homepage and key pages.",
-        "why": "Helps Google and AI assistants understand what the product is.",
-        "effort": "medium"
+        "action": "Add valid JSON-LD structured data to your pages, including an appropriate type on the homepage.",
+        "why": "Only 1 out of 50 checked pages currently has valid JSON-LD, giving this metric a score of 1.0.",
+        "effort": "high"
       },
       {
         "priority": 2,
         "metric": "title_meta",
-        "action": "Rewrite titles to 30-60 characters and meta descriptions to 70-160 characters on the failing pages.",
-        "why": "Titles and descriptions are what people see in search results.",
+        "action": "Update titles and meta descriptions so they meet the length rules across your checked pages.",
+        "why": "Only 19 titles and 15 meta descriptions pass the requirements out of 50 pages checked.",
         "effort": "medium"
       },
       {
         "priority": 3,
         "metric": "single_h1",
-        "action": "Give every page exactly one clear H1 heading.",
-        "why": "The H1 tells readers and search engines what the page is about.",
+        "action": "Add a single non-empty H1 heading to the 16 pages that are missing one.",
+        "why": "Only 34 out of 50 pages currently have the correct number of H1 headings.",
         "effort": "low"
       },
       {
         "priority": 4,
         "metric": "broken_links",
-        "action": "Fix or remove the internal links that return errors.",
-        "why": "Broken links frustrate visitors and waste search engines' crawl time.",
+        "action": "Fix or remove the 2 broken internal links returning a 404 status found on your roadmap page.",
+        "why": "Resolving these broken links improves user experience and crawl efficiency out of 354 links checked.",
         "effort": "low"
       }
     ],
-    "dropped": [],
-    "note": "Generated without AI (AI unavailable: LLM is not configured (set LLM_PROVIDER=gemini and GEMINI_API_KEY))."
+    "dropped": []
   },
-  "id": 1
+  "id": 3
 }
