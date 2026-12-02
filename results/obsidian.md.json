@@ -1,0 +1,1309 @@
+{
+  "url": "https://obsidian.md",
+  "site": "obsidian.md",
+  "created_at": "2026-12-02T09:20:49+00:00",
+  "pages_crawled": 50,
+  "page_limit": 50,
+  "pages_blocked_by_robots": 0,
+  "pages_in_other_languages": 14,
+  "overall_score": 56.6,
+  "score_weights": {
+    "title_meta": 0.2,
+    "broken_links": 0.2,
+    "structured_data": 0.2,
+    "ai_crawler_access": 0.2,
+    "single_h1": 0.2
+  },
+  "metrics": {
+    "title_meta": {
+      "name": "Title and meta description",
+      "score": 34.0,
+      "passed": false,
+      "rule": "Title 30-60 characters; meta description 70-160 characters",
+      "summary": {
+        "pages_checked": 50,
+        "titles_passing": 19,
+        "titles_missing": 0,
+        "meta_passing": 15,
+        "meta_missing": 0
+      },
+      "details": [
+        {
+          "url": "https://obsidian.md/",
+          "title": "Obsidian - Sharpen your thinking",
+          "title_length": 32,
+          "title_ok": true,
+          "meta_description": "The free and flexible app for your private thoughts.",
+          "meta_length": 52,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/download",
+          "title": "Download - Obsidian",
+          "title_length": 19,
+          "title_ok": false,
+          "meta_description": "Obsidian is available on all major platforms. Download Obsidian for iOS, Android, macOS, Windows and Linux.",
+          "meta_length": 107,
+          "meta_ok": true
+        },
+        {
+          "url": "https://obsidian.md/pricing",
+          "title": "Pricing - Obsidian",
+          "title_length": 18,
+          "title_ok": false,
+          "meta_description": "Obsidian is free and 100% user-supported.",
+          "meta_length": 41,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/sync",
+          "title": "Obsidian Sync",
+          "title_length": 13,
+          "title_ok": false,
+          "meta_description": "Obsidian Sync is the simple and secure way to synchronize your Obsidian notes across any device and OS.",
+          "meta_length": 103,
+          "meta_ok": true
+        },
+        {
+          "url": "https://obsidian.md/publish",
+          "title": "Obsidian Publish",
+          "title_length": 16,
+          "title_ok": false,
+          "meta_description": "Obsidian Publish is the easiest way to publish your wiki, knowledge base, documentation, or digital garden.",
+          "meta_length": 107,
+          "meta_ok": true
+        },
+        {
+          "url": "https://obsidian.md/enterprise/",
+          "title": "Meet the teams that trust Obsidian - Obsidian",
+          "title_length": 45,
+          "title_ok": true,
+          "meta_description": "Organizations that demand the highest security trust Obsidian. Their teams rely on Obsidian to think more effectively and keep total ownership over private data.",
+          "meta_length": 161,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/account/",
+          "title": "Account - Obsidian",
+          "title_length": 18,
+          "title_ok": false,
+          "meta_description": "Manage your Obsidian account.",
+          "meta_length": 29,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/clipper",
+          "title": "Obsidian Web Clipper",
+          "title_length": 20,
+          "title_ok": false,
+          "meta_description": "Highlight and capture web pages in your favorite browser. Save anything and everything with just one click.",
+          "meta_length": 107,
+          "meta_ok": true
+        },
+        {
+          "url": "https://obsidian.md/help/",
+          "title": "Home - Obsidian Help",
+          "title_length": 20,
+          "title_ok": false,
+          "meta_description": "Home - Obsidian Help",
+          "meta_length": 20,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/about",
+          "title": "About - Obsidian",
+          "title_length": 16,
+          "title_ok": false,
+          "meta_description": "Our guiding principles are set in stone: yours, durable, private, malleable, independent.",
+          "meta_length": 89,
+          "meta_ok": true
+        },
+        {
+          "url": "https://obsidian.md/blog/",
+          "title": "Obsidian Blog - Obsidian",
+          "title_length": 24,
+          "title_ok": false,
+          "meta_description": "What's new with Obsidian? Follow the latest news, announcements, and stories about Obsidian.",
+          "meta_length": 92,
+          "meta_ok": true
+        },
+        {
+          "url": "https://obsidian.md/changelog/",
+          "title": "Obsidian Changelog - Obsidian",
+          "title_length": 29,
+          "title_ok": false,
+          "meta_description": "Follow the latest updates to Obsidian apps for desktop and mobile.",
+          "meta_length": 66,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/roadmap/",
+          "title": "Obsidian Roadmap - Obsidian",
+          "title_length": 27,
+          "title_ok": false,
+          "meta_description": "We're chipping away at improvements to Obsidian. Learn about what's coming next.",
+          "meta_length": 80,
+          "meta_ok": true
+        },
+        {
+          "url": "https://obsidian.md/security",
+          "title": "Security - Obsidian",
+          "title_length": 19,
+          "title_ok": false,
+          "meta_description": "Obsidian is designed to be a private and secure space for your thoughts.",
+          "meta_length": 72,
+          "meta_ok": true
+        },
+        {
+          "url": "https://obsidian.md/softwear",
+          "title": "Obsidian Softwear — Store",
+          "title_length": 25,
+          "title_ok": false,
+          "meta_description": "Official Obsidian apparel and accessories for analog connections. Worldwide shipping.",
+          "meta_length": 85,
+          "meta_ok": true
+        },
+        {
+          "url": "https://obsidian.md/privacy",
+          "title": "Privacy Policy - Obsidian",
+          "title_length": 25,
+          "title_ok": false,
+          "meta_description": "The privacy policy you agree to by using Obsidian apps and services.",
+          "meta_length": 68,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/canvas",
+          "title": "Obsidian Canvas - Visualize your ideas",
+          "title_length": 38,
+          "title_ok": true,
+          "meta_description": "Obsidian Canvas gives you infinite space to research, brainstorm, diagram, and lay out your ideas.",
+          "meta_length": 98,
+          "meta_ok": true
+        },
+        {
+          "url": "https://obsidian.md/mobile",
+          "title": "Obsidian for iOS and Android",
+          "title_length": 28,
+          "title_ok": false,
+          "meta_description": "Obsidian Mobile brings the power of our desktop app to your mobile devices.",
+          "meta_length": 75,
+          "meta_ok": true
+        },
+        {
+          "url": "https://obsidian.md/cli",
+          "title": "Obsidian CLI",
+          "title_length": 12,
+          "title_ok": false,
+          "meta_description": "Obsidian CLI is a programmatic playground for plain text. Anything you can do in Obsidian you can do from the command line.",
+          "meta_length": 123,
+          "meta_ok": true
+        },
+        {
+          "url": "https://obsidian.md/license",
+          "title": "License Overview - Obsidian",
+          "title_length": 27,
+          "title_ok": false,
+          "meta_description": "A simplified summary of our licenses and terms. Obsidian is free for personal and non-profit use.",
+          "meta_length": 97,
+          "meta_ok": true
+        },
+        {
+          "url": "https://obsidian.md/terms",
+          "title": "Terms of Service - Obsidian",
+          "title_length": 27,
+          "title_ok": false,
+          "meta_description": "The terms you agree to by using Obsidian apps and services.",
+          "meta_length": 59,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/brand",
+          "title": "Obsidian Brand Guidelines",
+          "title_length": 25,
+          "title_ok": false,
+          "meta_description": "Download the Obsidian logo and brand assets.",
+          "meta_length": 44,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/ar/",
+          "title": "Obsidian - شحذ تفكيرك",
+          "title_length": 21,
+          "title_ok": false,
+          "meta_description": "التطبيق المجاني والمرن لأفكارك الخاصة.",
+          "meta_length": 38,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/bn/",
+          "title": "Obsidian - আপনার চিন্তাকে আরও ধারালো করুন",
+          "title_length": 41,
+          "title_ok": true,
+          "meta_description": "আপনার ব্যক্তিগত চিন্তার জন্য একটি বিনামূল্যে এবং নমনীয় অ্যাপ।",
+          "meta_length": 62,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/de/",
+          "title": "Obsidian - Schärfe dein Denken",
+          "title_length": 30,
+          "title_ok": true,
+          "meta_description": "Die kostenlose und flexible App für deine privaten Gedanken.",
+          "meta_length": 60,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/es/",
+          "title": "Obsidian - Afila tu pensamiento",
+          "title_length": 31,
+          "title_ok": true,
+          "meta_description": "La aplicación gratuita y flexible para tus pensamientos privados.",
+          "meta_length": 65,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/fr/",
+          "title": "Obsidian - Affûtez votre pensée",
+          "title_length": 31,
+          "title_ok": true,
+          "meta_description": "L’application gratuite et flexible pour vos pensées privées.",
+          "meta_length": 60,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/it/",
+          "title": "Obsidian - Affina il tuo pensiero",
+          "title_length": 33,
+          "title_ok": true,
+          "meta_description": "L’app gratuita e flessibile per i tuoi pensieri privati.",
+          "meta_length": 56,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/ja/",
+          "title": "Obsidian - 思考を研ぎ澄ます",
+          "title_length": 19,
+          "title_ok": false,
+          "meta_description": "プライベートな思考のための、無料で柔軟なアプリ。",
+          "meta_length": 24,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/ko/",
+          "title": "Obsidian - 사고를 날카롭게",
+          "title_length": 19,
+          "title_ok": false,
+          "meta_description": "당신만의 생각을 위한 무료 유연한 앱.",
+          "meta_length": 21,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/pl/",
+          "title": "Obsidian — myśl wyraźniej",
+          "title_length": 25,
+          "title_ok": false,
+          "meta_description": "Bezpłatna aplikacja na Twoje prywatne notatki.",
+          "meta_length": 46,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/pt-BR/",
+          "title": "Obsidian - Aprimore seu pensamento",
+          "title_length": 34,
+          "title_ok": true,
+          "meta_description": "O aplicativo gratuito e flexível para seus pensamentos privados.",
+          "meta_length": 64,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/ro/",
+          "title": "Obsidian - Perfecționați-vă gândirea",
+          "title_length": 36,
+          "title_ok": true,
+          "meta_description": "Aplicația gratuită și flexibilă pentru gândurile dvs. private.",
+          "meta_length": 62,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/ru/",
+          "title": "Obsidian - Оттачивайте мышление",
+          "title_length": 31,
+          "title_ok": true,
+          "meta_description": "Бесплатное и гибкое приложение для ваших личных мыслей.",
+          "meta_length": 55,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/sv/",
+          "title": "Obsidian - Skärp ditt tänkande",
+          "title_length": 30,
+          "title_ok": true,
+          "meta_description": "Den fria och flexibla appen för dina privata tankar.",
+          "meta_length": 52,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/zh/",
+          "title": "Obsidian - 磨砺你的思维",
+          "title_length": 17,
+          "title_ok": false,
+          "meta_description": "免费且灵活的私人笔记应用。",
+          "meta_length": 13,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/buy/sync",
+          "title": "Sync Plan - Obsidian",
+          "title_length": 20,
+          "title_ok": false,
+          "meta_description": "Choose a Sync plan.",
+          "meta_length": 19,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/buy/publish",
+          "title": "Publish Plan - Obsidian",
+          "title_length": 23,
+          "title_ok": false,
+          "meta_description": "Choose a Publish plan.",
+          "meta_length": 22,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/buy/catalyst",
+          "title": "Catalyst - Obsidian",
+          "title_length": 19,
+          "title_ok": false,
+          "meta_description": "Buy Obsidian catalyst.",
+          "meta_length": 22,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/help/catalyst",
+          "title": "Catalyst license - Obsidian Help",
+          "title_length": 32,
+          "title_ok": true,
+          "meta_description": "Catalyst license - Obsidian Help",
+          "meta_length": 32,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/buy/license",
+          "title": "License - Obsidian",
+          "title_length": 18,
+          "title_ok": false,
+          "meta_description": "Choose a commercial license.",
+          "meta_length": 28,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/help/credit",
+          "title": "Obsidian Credit - Obsidian Help",
+          "title_length": 31,
+          "title_ok": true,
+          "meta_description": "Obsidian Credit - Obsidian Help",
+          "meta_length": 31,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/help/refunds",
+          "title": "Refund policy - Obsidian Help",
+          "title_length": 29,
+          "title_ok": false,
+          "meta_description": "Refund policy - Obsidian Help",
+          "meta_length": 29,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/help/discounts",
+          "title": "Education and non-profit discount - Obsidian Help",
+          "title_length": 49,
+          "title_ok": true,
+          "meta_description": "Education and non-profit discount - Obsidian Help",
+          "meta_length": 49,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/help/sync/security",
+          "title": "Security and privacy - Obsidian Help",
+          "title_length": 36,
+          "title_ok": true,
+          "meta_description": "Security and privacy - Obsidian Help",
+          "meta_length": 36,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/help/sync/headless",
+          "title": "Headless Sync - Obsidian Help",
+          "title_length": 29,
+          "title_ok": false,
+          "meta_description": "Headless Sync - Obsidian Help",
+          "meta_length": 29,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/help/web-clipper",
+          "title": "Introduction to Obsidian Web Clipper - Obsidian Help",
+          "title_length": 52,
+          "title_ok": true,
+          "meta_description": "Introduction to Obsidian Web Clipper - Obsidian Help",
+          "meta_length": 52,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/help/credits",
+          "title": "Credits - Obsidian Help",
+          "title_length": 23,
+          "title_ok": false,
+          "meta_description": "Credits - Obsidian Help",
+          "meta_length": 23,
+          "meta_ok": false
+        },
+        {
+          "url": "https://obsidian.md/blog/2026-obsidian-october/",
+          "title": "Obsidian October 2026 - Obsidian",
+          "title_length": 32,
+          "title_ok": true,
+          "meta_description": "Take the State of Obsidian survey, build in public, and help improve plugins, themes, and community projects.",
+          "meta_length": 109,
+          "meta_ok": true
+        },
+        {
+          "url": "https://obsidian.md/blog/cure53-tob-sync-audits/",
+          "title": "Obsidian Sync audits by Cure53 and Trail of Bits - Obsidian",
+          "title_length": 59,
+          "title_ok": true,
+          "meta_description": "Two security audits of Obsidian Sync are now available. All findings have been addressed via remediations and disclosures validated by the respective auditors.",
+          "meta_length": 159,
+          "meta_ok": true
+        }
+      ]
+    },
+    "broken_links": {
+      "name": "Broken internal links",
+      "score": 80,
+      "passed": false,
+      "rule": "Zero internal links returning HTTP 4xx or 5xx",
+      "summary": {
+        "links_checked": 354,
+        "broken": 2,
+        "could_not_check": 0,
+        "likely_false_positives": 1,
+        "skipped_over_limit": 225
+      },
+      "details": {
+        "broken": [
+          {
+            "url": "https://obsidian.md/changelog/2022-09-29-desktop-v0.16.0",
+            "status": 404,
+            "found_on": [
+              "https://obsidian.md/roadmap/"
+            ]
+          },
+          {
+            "url": "https://obsidian.md/roadmap/changelog/2020-05-18-desktop-v0.6.0",
+            "status": 404,
+            "found_on": [
+              "https://obsidian.md/roadmap/"
+            ]
+          }
+        ],
+        "could_not_check": [],
+        "likely_false_positives": [
+          {
+            "url": "https://obsidian.md/cdn-cgi/l/email-protection",
+            "status": 404,
+            "reason": "Cloudflare email protection: the email address is restored by JavaScript in a visitor's browser, so this works for people but returns 404 to crawlers",
+            "found_on": [
+              "https://obsidian.md/blog/2026-obsidian-october/",
+              "https://obsidian.md/blog/cure53-tob-sync-audits/",
+              "https://obsidian.md/brand",
+              "https://obsidian.md/changelog/",
+              "https://obsidian.md/pricing",
+              "https://obsidian.md/privacy",
+              "https://obsidian.md/terms"
+            ]
+          }
+        ]
+      }
+    },
+    "structured_data": {
+      "name": "Structured data (JSON-LD)",
+      "score": 1.0,
+      "passed": false,
+      "rule": "At least 80% of pages have valid JSON-LD, and the homepage declares one of Organization, Product, SoftwareApplication, WebApplication, WebSite",
+      "summary": {
+        "pages_checked": 50,
+        "pages_with_valid_jsonld": 1,
+        "pages_with_invalid_jsonld": 0,
+        "homepage_types": []
+      },
+      "details": [
+        {
+          "url": "https://obsidian.md/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/download",
+          "valid_blocks": 1,
+          "invalid_blocks": 0,
+          "types": [
+            "MobileApplication",
+            "SoftwareApplication"
+          ]
+        },
+        {
+          "url": "https://obsidian.md/pricing",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/sync",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/publish",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/enterprise/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/account/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/clipper",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/help/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/about",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/blog/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/changelog/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/roadmap/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/security",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/softwear",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/privacy",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/canvas",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/mobile",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/cli",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/license",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/terms",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/brand",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/ar/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/bn/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/de/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/es/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/fr/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/it/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/ja/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/ko/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/pl/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/pt-BR/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/ro/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/ru/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/sv/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/zh/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/buy/sync",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/buy/publish",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/buy/catalyst",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/help/catalyst",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/buy/license",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/help/credit",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/help/refunds",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/help/discounts",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/help/sync/security",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/help/sync/headless",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/help/web-clipper",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/help/credits",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/blog/2026-obsidian-october/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        },
+        {
+          "url": "https://obsidian.md/blog/cure53-tob-sync-audits/",
+          "valid_blocks": 0,
+          "invalid_blocks": 0,
+          "types": []
+        }
+      ]
+    },
+    "ai_crawler_access": {
+      "name": "AI crawler access",
+      "score": 100.0,
+      "passed": true,
+      "rule": "robots.txt lets Googlebot, OAI-SearchBot and PerplexityBot fetch the homepage",
+      "summary": {
+        "search_bots_allowed": 3,
+        "search_bots_checked": 3,
+        "robots_txt": "robots.txt found"
+      },
+      "details": {
+        "search_bots": [
+          {
+            "bot": "Googlebot",
+            "used_for": "Google Search and AI Overviews",
+            "allowed": true
+          },
+          {
+            "bot": "OAI-SearchBot",
+            "used_for": "ChatGPT search",
+            "allowed": true
+          },
+          {
+            "bot": "PerplexityBot",
+            "used_for": "Perplexity",
+            "allowed": true
+          }
+        ],
+        "training_bots_info_only": [
+          {
+            "bot": "GPTBot",
+            "used_for": "OpenAI model training",
+            "allowed": true
+          },
+          {
+            "bot": "Google-Extended",
+            "used_for": "Gemini training and grounding",
+            "allowed": true
+          }
+        ]
+      }
+    },
+    "single_h1": {
+      "name": "One H1 per page",
+      "score": 68.0,
+      "passed": false,
+      "rule": "Every page has exactly one non-empty <h1>",
+      "summary": {
+        "pages_checked": 50,
+        "pages_ok": 34,
+        "pages_without_h1": 16,
+        "pages_with_multiple_h1": 0
+      },
+      "details": [
+        {
+          "url": "https://obsidian.md/",
+          "h1_count": 1,
+          "h1_text": [
+            "Sharpen your thinking."
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/download",
+          "h1_count": 0,
+          "h1_text": [],
+          "ok": false
+        },
+        {
+          "url": "https://obsidian.md/pricing",
+          "h1_count": 0,
+          "h1_text": [],
+          "ok": false
+        },
+        {
+          "url": "https://obsidian.md/sync",
+          "h1_count": 1,
+          "h1_text": [
+            "All your notes, on all your devices."
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/publish",
+          "h1_count": 1,
+          "h1_text": [
+            "Give your knowledge a home on the web."
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/enterprise/",
+          "h1_count": 1,
+          "h1_text": [
+            "Meet the teams that trust Obsidian."
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/account/",
+          "h1_count": 0,
+          "h1_text": [],
+          "ok": false
+        },
+        {
+          "url": "https://obsidian.md/clipper",
+          "h1_count": 1,
+          "h1_text": [
+            "Save the web."
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/help/",
+          "h1_count": 0,
+          "h1_text": [],
+          "ok": false
+        },
+        {
+          "url": "https://obsidian.md/about",
+          "h1_count": 1,
+          "h1_text": [
+            "Manifesto"
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/blog/",
+          "h1_count": 1,
+          "h1_text": [
+            "Blog"
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/changelog/",
+          "h1_count": 1,
+          "h1_text": [
+            "Changelog"
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/roadmap/",
+          "h1_count": 1,
+          "h1_text": [
+            "Roadmap"
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/security",
+          "h1_count": 1,
+          "h1_text": [
+            "Security"
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/softwear",
+          "h1_count": 1,
+          "h1_text": [
+            "For analog connections."
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/privacy",
+          "h1_count": 1,
+          "h1_text": [
+            "Privacy"
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/canvas",
+          "h1_count": 1,
+          "h1_text": [
+            "Visualize your ideas."
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/mobile",
+          "h1_count": 1,
+          "h1_text": [
+            "Fast. Free. Full‑featured."
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/cli",
+          "h1_count": 1,
+          "h1_text": [
+            "Command your vault."
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/license",
+          "h1_count": 1,
+          "h1_text": [
+            "License overview"
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/terms",
+          "h1_count": 1,
+          "h1_text": [
+            "Terms of service"
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/brand",
+          "h1_count": 1,
+          "h1_text": [
+            "Brand"
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/ar/",
+          "h1_count": 1,
+          "h1_text": [
+            "شحذ تفكيرك."
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/bn/",
+          "h1_count": 1,
+          "h1_text": [
+            "আপনার চিন্তাকে আরও ধারালো করুন।"
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/de/",
+          "h1_count": 1,
+          "h1_text": [
+            "Schärfe dein Denken."
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/es/",
+          "h1_count": 1,
+          "h1_text": [
+            "Afila tu pensamiento."
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/fr/",
+          "h1_count": 1,
+          "h1_text": [
+            "Affûtez votre pensée."
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/it/",
+          "h1_count": 1,
+          "h1_text": [
+            "Affina il tuo pensiero."
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/ja/",
+          "h1_count": 1,
+          "h1_text": [
+            "思考を研ぎ澄ます。"
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/ko/",
+          "h1_count": 1,
+          "h1_text": [
+            "사고를 날카롭게."
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/pl/",
+          "h1_count": 1,
+          "h1_text": [
+            "Myśl wyraźniej."
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/pt-BR/",
+          "h1_count": 1,
+          "h1_text": [
+            "Aprimore seu pensamento."
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/ro/",
+          "h1_count": 1,
+          "h1_text": [
+            "Perfecționați-vă gândirea."
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/ru/",
+          "h1_count": 1,
+          "h1_text": [
+            "Оттачивайте мышление."
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/sv/",
+          "h1_count": 1,
+          "h1_text": [
+            "Skärp ditt tänkande."
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/zh/",
+          "h1_count": 1,
+          "h1_text": [
+            "磨砺你的思维。"
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/buy/sync",
+          "h1_count": 0,
+          "h1_text": [],
+          "ok": false
+        },
+        {
+          "url": "https://obsidian.md/buy/publish",
+          "h1_count": 0,
+          "h1_text": [],
+          "ok": false
+        },
+        {
+          "url": "https://obsidian.md/buy/catalyst",
+          "h1_count": 0,
+          "h1_text": [],
+          "ok": false
+        },
+        {
+          "url": "https://obsidian.md/help/catalyst",
+          "h1_count": 0,
+          "h1_text": [],
+          "ok": false
+        },
+        {
+          "url": "https://obsidian.md/buy/license",
+          "h1_count": 0,
+          "h1_text": [],
+          "ok": false
+        },
+        {
+          "url": "https://obsidian.md/help/credit",
+          "h1_count": 0,
+          "h1_text": [],
+          "ok": false
+        },
+        {
+          "url": "https://obsidian.md/help/refunds",
+          "h1_count": 0,
+          "h1_text": [],
+          "ok": false
+        },
+        {
+          "url": "https://obsidian.md/help/discounts",
+          "h1_count": 0,
+          "h1_text": [],
+          "ok": false
+        },
+        {
+          "url": "https://obsidian.md/help/sync/security",
+          "h1_count": 0,
+          "h1_text": [],
+          "ok": false
+        },
+        {
+          "url": "https://obsidian.md/help/sync/headless",
+          "h1_count": 0,
+          "h1_text": [],
+          "ok": false
+        },
+        {
+          "url": "https://obsidian.md/help/web-clipper",
+          "h1_count": 0,
+          "h1_text": [],
+          "ok": false
+        },
+        {
+          "url": "https://obsidian.md/help/credits",
+          "h1_count": 0,
+          "h1_text": [],
+          "ok": false
+        },
+        {
+          "url": "https://obsidian.md/blog/2026-obsidian-october/",
+          "h1_count": 1,
+          "h1_text": [
+            "Obsidian October 2026"
+          ],
+          "ok": true
+        },
+        {
+          "url": "https://obsidian.md/blog/cure53-tob-sync-audits/",
+          "h1_count": 1,
+          "h1_text": [
+            "Obsidian Sync audits by Cure53 and Trail of Bits"
+          ],
+          "ok": true
+        }
+      ]
+    }
+  },
+  "action_plan": {
+    "source": "rules",
+    "actions": [
+      {
+        "priority": 1,
+        "metric": "structured_data",
+        "action": "Add JSON-LD describing the product (e.g. SoftwareApplication) to the homepage and key pages.",
+        "why": "Helps Google and AI assistants understand what the product is.",
+        "effort": "medium"
+      },
+      {
+        "priority": 2,
+        "metric": "title_meta",
+        "action": "Rewrite titles to 30-60 characters and meta descriptions to 70-160 characters on the failing pages.",
+        "why": "Titles and descriptions are what people see in search results.",
+        "effort": "medium"
+      },
+      {
+        "priority": 3,
+        "metric": "single_h1",
+        "action": "Give every page exactly one clear H1 heading.",
+        "why": "The H1 tells readers and search engines what the page is about.",
+        "effort": "low"
+      },
+      {
+        "priority": 4,
+        "metric": "broken_links",
+        "action": "Fix or remove the internal links that return errors.",
+        "why": "Broken links frustrate visitors and waste search engines' crawl time.",
+        "effort": "low"
+      }
+    ],
+    "dropped": [],
+    "note": "Generated without AI (AI unavailable: LLM is not configured (set LLM_PROVIDER=gemini and GEMINI_API_KEY))."
+  },
+  "id": 1
+}
