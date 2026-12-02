@@ -26,7 +26,7 @@ def main():
 
     out = ROOT / "results" / f"{report['site']}.json"
     Path(out).parent.mkdir(exist_ok=True)
-    out.write_text(json.dumps(report, indent=2, ensure_ascii=False))
+    out.write_text(json.dumps(report, indent=2, ensure_ascii=False),encoding="utf-8")
 
     print(f"\n{report['site']}: overall score {report['overall_score']}/100 "
           f"({report['pages_crawled']} pages, {report['pages_in_other_languages']} in other languages)\n")
