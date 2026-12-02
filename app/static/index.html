@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEO Audit Assistant</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1d2433; --muted:#667085; --line:#e4e7ec;
+          --accent:#2f6fed; --ok:#137a3d; --ok-bg:#e8f5ec; --bad:#b42318; --bad-bg:#fdecec; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width:960px; margin:0 auto; padding:28px 16px 64px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { color:var(--muted); margin:0 0 18px; }
+  form { display:flex; gap:8px; flex-wrap:wrap; }
+  input { padding:11px 13px; font-size:15px; border:1px solid var(--line); border-radius:8px; background:#fff; }
+  #url { flex:1; min-width:220px; }
+  #pages { width:90px; }
+  button { padding:11px 18px; font-size:15px; border:0; border-radius:8px; background:var(--accent); color:#fff; cursor:pointer; }
+  button:disabled { opacity:.6; cursor:wait; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; margin-top:14px; }
+  .head { display:flex; align-items:center; gap:18px; flex-wrap:wrap; }
+  .score { font-size:44px; font-weight:700; line-height:1; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:12px; margin-top:14px; }
+  .metric h3 { margin:0 0 6px; font-size:15px; }
+  .pill { display:inline-block; font-size:12px; font-weight:600; padding:2px 9px; border-radius:999px; }
+  .pass { background:var(--ok-bg); color:var(--ok); } .fail { background:var(--bad-bg); color:var(--bad); }
+  .rule { color:var(--muted); font-size:13px; margin:6px 0; }
+  .kv { font-size:13px; margin:0; padding-left:16px; }
+  ol.actions li { margin-bottom:10px; }
+  .tag { font-size:12px; color:var(--muted); }
+  details { margin-top:10px; } summary { cursor:pointer; font-weight:600; }
+  .scroll { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; font-size:13px; margin-top:8px; }
+  th, td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--muted); }
+  td.num { text-align:right; white-space:nowrap; }
+  .error { background:var(--bad-bg); color:var(--bad); }
+</style>
+</head>
+<body>
+<main>
+  <h1>SEO Audit Assistant</h1>
+  <p class="sub">Enter a product website. The crawler checks up to 50 pages and reports five SEO metrics.
+     Scores come from the crawler; the AI only writes the action list.</p>
+  <form id="form">
+    <input id="url" value="https://obsidian.md" placeholder="https://example.com" required>
+    <input id="pages" type="number" min="1" max="50" value="50" title="Max pages">
+    <button id="go">Audit</button>
+  </form>
+  <div id="out"></div>
+</main>
+<script>
+const out = document.getElementById("out");
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pill = ok => `<span class="pill ${ok ? "pass" : "fail"}">${ok ? "PASS" : "FAIL"}</span>`;
+const table = (cols, rows) => `<div class="scroll"><table><tr>${cols.map(c => `<th>${esc(c)}</th>`).join("")}</tr>
+  ${rows.map(r => `<tr>${r.map(v => `<td class="${typeof v === "number" ? "num" : ""}">${v}</td>`).join("")}</tr>`).join("")}</table></div>`;
+
+function details(key, m) {
+  const d = m.details;
+  if (key === "title_meta") return table(["Page", "Title", "Chars", "Meta chars", "OK"],
+    d.map(r => [esc(r.url), esc(r.title ?? "(missing)"), r.title_length, r.meta_length, pill(r.title_ok && r.meta_ok)]));
+  if (key === "broken_links") return d.broken.length || d.could_not_check.length || d.likely_false_positives.length
+    ? table(["Link", "Result", "Found on"], [
+        ...d.broken.map(b => [esc(b.url), "BROKEN: HTTP " + b.status, esc(b.found_on.slice(0, 3).join(", "))]),
+        ...d.likely_false_positives.map(b => [esc(b.url), "HTTP " + b.status + ", likely false positive: " + esc(b.reason),
+                                              esc(b.found_on.slice(0, 3).join(", "))]),
+        ...d.could_not_check.map(b => [esc(b.url), "not checked: " + esc(b.reason), esc(b.found_on.slice(0, 3).join(", "))])])
+    : "<p>No broken internal links.</p>";
+  if (key === "structured_data") return table(["Page", "Valid blocks", "Invalid", "Types"],
+    d.map(r => [esc(r.url), r.valid_blocks, r.invalid_blocks, esc(r.types.join(", "))]));
+  if (key === "ai_crawler_access") return table(["Crawler", "Used for", "Allowed", "Scored"],
+    [...d.search_bots.map(b => [esc(b.bot), esc(b.used_for), pill(b.allowed), "yes"]),
+     ...d.training_bots_info_only.map(b => [esc(b.bot), esc(b.used_for), pill(b.allowed), "no (info)"])]);
+  if (key === "single_h1") return table(["Page", "H1 count", "H1 text"],
+    d.map(r => [esc(r.url), r.h1_count, esc(r.h1_text.join(" | "))]));
+  return "";
+}
+
+function render(r) {
+  const plan = r.action_plan;
+  out.innerHTML = `
+    <div class="card head">
+      <div><div class="score">${r.overall_score}</div><div class="tag">overall score / 100</div></div>
+      <div>${esc(r.site)} · ${r.pages_crawled} pages crawled (limit ${r.page_limit}, ${r.pages_in_other_languages} in other languages) · audit #${r.id}<br>
+        <span class="tag">${esc(r.created_at)} · each metric weighs 20%</span></div>
+    </div>
+    <div class="grid">${Object.entries(r.metrics).map(([k, m]) => `
+      <div class="card metric"><h3>${esc(m.name)}</h3>${pill(m.passed)} <b>${m.score}</b>/100
+        <p class="rule">${esc(m.rule)}</p>
+        <ul class="kv">${Object.entries(m.summary).map(([a, b]) =>
+          `<li>${esc(a.replaceAll("_", " "))}: ${esc(Array.isArray(b) ? b.join(", ") || "none" : b)}</li>`).join("")}</ul>
+      </div>`).join("")}
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">Action list for this week
+        <span class="tag">${plan.source === "llm" ? "written by AI from the crawler's findings" : esc(plan.note)}</span></h3>
+      <ol class="actions">${plan.actions.map(a => `<li><b>${esc(a.action)}</b><br>
+        <span class="tag">${esc(a.metric)} · effort ${esc(a.effort)}</span><br>${esc(a.why)}</li>`).join("")}</ol>
+      ${plan.dropped && plan.dropped.length ? `<p class="tag">Removed AI suggestions: ${esc(plan.dropped.join("; "))}</p>` : ""}
+    </div>
+    ${Object.entries(r.metrics).map(([k, m]) => `<div class="card"><details><summary>${esc(m.name)}: details</summary>
+      ${details(k, m)}</details></div>`).join("")}`;
+}
+
+document.getElementById("form").addEventListener("submit", async e => {
+  e.preventDefault();
+  const btn = document.getElementById("go");
+  btn.disabled = true;
+  out.innerHTML = `<div class="card">Crawling… this takes about 10–60 seconds.</div>`;
+  try {
+    const res = await fetch("/api/audit", {method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({url: document.getElementById("url").value, max_pages: +document.getElementById("pages").value})});
+    const data = await res.json();
+    if (!res.ok) out.innerHTML = `<div class="card error"><b>${esc(data.error)}</b>: ${esc(data.message)}</div>`;
+    else render(data);
+  } catch (err) {
+    out.innerHTML = `<div class="card error">Could not reach the server. Is it running?</div>`;
+  } finally { btn.disabled = false; }
+});
+</script>
+</body>
+</html>
