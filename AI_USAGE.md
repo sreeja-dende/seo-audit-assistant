@@ -18,7 +18,7 @@ Smaller mistakes were caught by tests: a fixture claimed a 100-character meta de
 
 ## A part I checked without AI
 
-**The two broken links.** The audit reported `/changelog/2022-09-29-desktop-v0.16.0` and `/roadmap/changelog/2020-05-18-desktop-v0.6.0` as broken. Before trusting this, I opened both in my phone browser without using AI. Both show Obsidian's custom 404 page with the message "You found an unresolved link", so I agree they are genuinely broken. I checked these by hand because a false "broken link" is the easiest way for an audit tool to lose a marketer's trust, as case 4 above showed.
+**The two broken links.** The audit reported `/changelog/2022-09-29-desktop-v0.16.0` and `/roadmap/changelog/2020-05-18-desktop-v0.6.0` as broken. Before trusting this, I opened both in my laptop browser without using AI. Both show Obsidian's custom 404 page with the message "You found an unresolved link", so I agree they are genuinely broken. I checked these by hand because a false "broken link" is the easiest way for an audit tool to lose a marketer's trust, as case 4 above showed.
 
 ## With one more day
 
