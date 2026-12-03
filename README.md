@@ -4,6 +4,7 @@ Enter a product website URL. The app crawls up to 50 pages of the site, reports 
 
 **Every metric value and the score are computed by the crawler. The LLM only writes the action list, and its output is checked before it is shown.**
 
+- **Demo video:** [watch on Google Drive](https://drive.google.com/file/d/1T-3DG_FiK70QMpmgNF9ciOOszvAuDfEN/view)
 - Site audited for this submission: **obsidian.md**. See [RESULTS.md](RESULTS.md).
 - Assumptions and open questions in the brief: [DECISIONS.md](DECISIONS.md)
 - How AI was used: [AI_USAGE.md](AI_USAGE.md)
